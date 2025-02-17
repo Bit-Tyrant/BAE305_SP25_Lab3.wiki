@@ -7,6 +7,7 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ## Summary
 ***
 
+We tested 3 circuits, one with an LED diode, another including a transistor with the LED, and finally one with a motor and transistors. The tests yielded the usefulness of a transistor to deliver higher current to various diodes that pull current than the current that was delivered to the transistor.
 
 ***
 ## Materials
@@ -31,6 +32,12 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ## Assembly Procedures
 ***
 
+All circuits were built onto the provided breadboard in the format that was described in the assignment prompt. The 1st circuit was built without a transistor, simply including a switch and an LED.
+
+***
+
+The 2nd circuit was built with a transistor included to test the gain. A potentiometer was added to adjust the current and voltage at various levels of LED luminosity. The luminosity was not measured, the brightness was observed as relative to the other levels.
+
 <img src= https://github.com/user-attachments/assets/bb36f53e-637c-4a76-a318-f2a5109e7c44 width=50%>
 
 *Image 1.* Inclusion of the Transistor in the circuit
@@ -40,10 +47,15 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 *Image 2.* The circuit including a potentiometer
 
 ***
+
+The 3rd Circuit included a motor to observe the voltage and current at different speeds, similarly to how the potentiometer was used in the 2nd test.
+
+***
 ## Test Equipment
 ***
 
 1.) Fluke 87 V DMM
+
 2.) Power Supply
 
 ***
@@ -176,7 +188,7 @@ Comparing these 2 values, it's apparent that the transistor is necessary to crea
 ## Conclusion
 ***
 
-
+A transistor can be used to deliver higher current needs than what was delivered to the system.
 
 
 
