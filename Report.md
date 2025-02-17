@@ -32,7 +32,11 @@ We tested 3 circuits, one with an LED diode, another including a transistor with
 ## Assembly Procedures
 ***
 
-All circuits were built onto the provided breadboard in the format that was described in the assignment prompt. The 1st circuit was built without a transistor, simply including a switch and an LED.
+All circuits were built onto the provided breadboard in the format that was described in the assignment prompt. The 1st circuit was built without a transistor, simply including a switch and an LED
+
+<img src= https://github.com/user-attachments/assets/681d9ce2-c29f-49bb-b487-2d7e584f1795 width=50%>
+
+*Image 1.* Circuit 1 and setting up the connections
 
 ***
 
@@ -40,11 +44,11 @@ The 2nd circuit was built with a transistor included to test the gain. A potenti
 
 <img src= https://github.com/user-attachments/assets/bb36f53e-637c-4a76-a318-f2a5109e7c44 width=50%>
 
-*Image 1.* Inclusion of the Transistor in the circuit
+*Image 2.* Inclusion of the Transistor in the circuit
 
 <img src= https://github.com/user-attachments/assets/ea183975-cefa-4606-8a60-c7723a5fb316 width=50%>
 
-*Image 2.* The circuit including a potentiometer
+*Image 3.* The circuit including a potentiometer
 
 ***
 
@@ -65,11 +69,11 @@ The 3rd Circuit included a motor to observe the voltage and current at different
 
 <img src= https://github.com/user-attachments/assets/c5a4d349-f0b1-4f2c-8405-c423739dca5a width=50%>
 
-*Image 3.* Testing the function of the LED circuit
+*Image 4.* Testing the function of the LED circuit
 
 <img src= https://github.com/user-attachments/assets/2fadbcbb-7944-4168-ad7f-2b45f9fb2ba7 width=50%>
 
-*Image 4.* Z Uruakpa adjusting the brightness of the LED using the potentiometer
+*Image 5.* Z Uruakpa adjusting the brightness of the LED using the potentiometer
 
 ***
 
