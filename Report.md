@@ -71,9 +71,6 @@ The 3rd Circuit included a motor to observe the voltage and current at different
 
 *Image 4.* Z Uruakpa adjusting the brightness of the LED using the potentiometer
 
-
-***
-## Results
 ***
 
 *Table 1.* Real values of the resistors
