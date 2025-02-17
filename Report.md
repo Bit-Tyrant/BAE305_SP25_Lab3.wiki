@@ -4,7 +4,6 @@
 By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 
 ***
-
 ## Summary
 ***
 
@@ -32,6 +31,11 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ## Assembly Procedures
 ***
 
+<img src= https://github.com/user-attachments/assets/bb36f53e-637c-4a76-a318-f2a5109e7c44 width=50%>
+*Image 1.* Inclusion of the Transistor in the circuit
+
+<img src= https://github.com/user-attachments/assets/ea183975-cefa-4606-8a60-c7723a5fb316 width=50%>
+*Image 2.* The circuit including a potentiometer
 
 ***
 ## Test Equipment
@@ -43,6 +47,13 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ***
 ## Test Procedure and Results
 ***
+
+
+<img src= https://github.com/user-attachments/assets/c5a4d349-f0b1-4f2c-8405-c423739dca5a width=50%>
+*Image 3.* Testing the function of the LED circuit
+
+<img src= https://github.com/user-attachments/assets/2fadbcbb-7944-4168-ad7f-2b45f9fb2ba7 width=50%>
+*Image 4.* Z Uruakpa adjusting the brightness of the LED using the potentiometer
 
 
 ***
@@ -135,14 +146,31 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ## Discussion
 ***
 
+Discussion Question 1: How does the current through the LED compare between circuits
+1 and 2?
+
+Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at
+saturation. We would like a much smaller value, such as the fraction of a volt that you
+measured in the first circuit across the switch, S1, when it is on. How does your
+measured VCE compare to the one listed in the datasheet? Do you think we are
+operating this transistor in the saturation region?
+
+Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when
+the motor is in the Fast setting? How does this compare with the circuit that drove the
+LED?
+
+Discussion Question 2: How much current is going through the motor in the Fast
+setting? How does this compare to the current that the LED circuit used? If the switch
+was only just barely able to meet the current requirements of the LED, could it support
+the motor directly or would the transistor switch be required?
 
 ***
 ## Conclusion
 ***
 
 
-<img src=https://github.com/user-attachments/assets/7a613298-8285-4f17-8979-20fe6dd36464 width=50%>
-![20250206_145537](https://github.com/user-attachments/assets/473ef97e-7b6c-4ec5-98ab-0934b1b19daa)
-![20250206_154001](https://github.com/user-attachments/assets/42ce5da4-caa7-4f55-b813-27fae7ab3889)
-![20250206_154012](https://github.com/user-attachments/assets/08664db6-21c5-4afa-9506-49cefd2d32be)
+
+
+
+
 
