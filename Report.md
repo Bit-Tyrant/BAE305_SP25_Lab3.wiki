@@ -13,6 +13,20 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ## Materials
 ***
 
+• Resistors: 2.2Ω, 270Ω, 1kΩ
+
+• An LED (any type)
+
+• A sliding switch (from the Sparkfun inventor’s kit)
+
+• An electric motor (from the Sparkfun inventor's kit)
+
+• A NTE 125 diode
+
+• A 1kΩ trimmer potentiometer
+
+• A TIP31C transistor
+
 
 ***
 ## Assembly Procedures
@@ -23,6 +37,8 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ## Test Equipment
 ***
 
+1.) Fluke 87 V DMM
+2.) Power Supply
 
 ***
 ## Test Procedure and Results
@@ -123,3 +139,10 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ***
 ## Conclusion
 ***
+
+
+<img src=https://github.com/user-attachments/assets/7a613298-8285-4f17-8979-20fe6dd36464 width=50%>
+![20250206_145537](https://github.com/user-attachments/assets/473ef97e-7b6c-4ec5-98ab-0934b1b19daa)
+![20250206_154001](https://github.com/user-attachments/assets/42ce5da4-caa7-4f55-b813-27fae7ab3889)
+![20250206_154012](https://github.com/user-attachments/assets/08664db6-21c5-4afa-9506-49cefd2d32be)
+
