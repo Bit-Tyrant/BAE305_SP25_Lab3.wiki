@@ -32,9 +32,11 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ***
 
 <img src= https://github.com/user-attachments/assets/bb36f53e-637c-4a76-a318-f2a5109e7c44 width=50%>
+
 *Image 1.* Inclusion of the Transistor in the circuit
 
 <img src= https://github.com/user-attachments/assets/ea183975-cefa-4606-8a60-c7723a5fb316 width=50%>
+
 *Image 2.* The circuit including a potentiometer
 
 ***
@@ -50,9 +52,11 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 
 
 <img src= https://github.com/user-attachments/assets/c5a4d349-f0b1-4f2c-8405-c423739dca5a width=50%>
+
 *Image 3.* Testing the function of the LED circuit
 
 <img src= https://github.com/user-attachments/assets/2fadbcbb-7944-4168-ad7f-2b45f9fb2ba7 width=50%>
+
 *Image 4.* Z Uruakpa adjusting the brightness of the LED using the potentiometer
 
 
@@ -146,23 +150,27 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ## Discussion
 ***
 
-Discussion Question 1: How does the current through the LED compare between circuits
-1 and 2?
+Between Circuit 1 and Circuit 2, the LED receives a different amount of current. When a transistor is added into circuit 2, the current through the LED increases from ≈10 mA in Circuit 1, to ≈15 mA in Circuit 2.
 
-Discussion Question 2: The datasheet mentions a maximum voltage drop (VCE) of 1.2V at
-saturation. We would like a much smaller value, such as the fraction of a volt that you
-measured in the first circuit across the switch, S1, when it is on. How does your
-measured VCE compare to the one listed in the datasheet? Do you think we are
-operating this transistor in the saturation region?
+***
+
+The measured V<sub>CE</sub> is 3.695 V when the switch is off, significantly more than 1.2 V, and is 15 mV when the switch is on. Simply comparing between the V<sub>CE</sub> of the datasheet (1.2 V) and that of the measured V<sub>CE</sub>, the transistor isn't operating in the saturation region. 
+
+***
 
 Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when
 the motor is in the Fast setting? How does this compare with the circuit that drove the
 LED?
 
-Discussion Question 2: How much current is going through the motor in the Fast
-setting? How does this compare to the current that the LED circuit used? If the switch
-was only just barely able to meet the current requirements of the LED, could it support
-the motor directly or would the transistor switch be required?
+V<sub>CE</sub> across Q<sub>1</sub> while the motor is on the fast setting is 70 mV.
+
+***
+
+Current through the motor on the fast setting: 79.4mA
+
+Current through the LED on the first circuit: 10.95mA
+
+Comparing these 2 values, it's apparent that the transistor is necessary to create the current gain the motor requires to run at that speed.
 
 ***
 ## Conclusion
