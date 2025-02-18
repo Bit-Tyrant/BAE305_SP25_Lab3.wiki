@@ -68,13 +68,22 @@ The 3rd Circuit included a motor to observe the voltage and current at different
 ***
 A total of four circuits were built with the given schematics. We ensured to measure every resistor used and measured the voltages at each test point with respect to ground as labeled on each schematic diagram. 
 
-For the circuit 2 that included LEDs, we measured voltage drops across the transistor when the LED was switched off and switched on. Values were recorded in a table
 
-For Circuit 3 that included a potentiometer, we measured the voltage across the given test points, Resistor 1 and 2 (R1 and R2) and LED 1 in respect to ground when: The LED was dim, A midpoint 1, a midpoint 2 and when the LED was bright by adjusting the potentiometer for each scenario.
+### Circuit 1
+For circuit 1 which included LEDs, we measured voltage drops across the transistor, the given test points, and the components: Resistor 1 (R1) and LED 1 in respect to ground when the LED was switched off and switched on, as well as measured the current through LED1 when the LED was switched on and off. 
+Values were recorded in a table
+
+
+### Circuit 2
+For circuit 2 which included LEDs and two resistors, we measured voltage drops across the transistor, the given test points, and the components: Resistor 1 and 2 (R1 and R2), LED 1, and S1 in respect to ground when the LED was switched off and switched on, as well as measured the current through LED1 and Resistor 2 when the LED was switched on and off. Values were recorded in a table
+
+### Circuit 3
+For Circuit 3 which included a potentiometer, we measured the voltage across the given test points, and the components: Resistor 1 and 2 (R1 and R2) and LED 1 with respect to ground when: The LED was dim, A midpoint 1, a midpoint 2 and when the LED was bright by adjusting the potentiometer for each scenario.
 We further measured the current through LED1 (Collector current) and R2 (base current) for each scenario and used their values to determine the Gain for each scenario using the formular: Gain = Collector Current/ Base current 
 Every value measured was double checked and recorded in a table 
 
-For circuit 4 that included a motor, we measured the voltage across the given test points Resistor 1 and 2 (R1 and R2) and Motor 1 (M1) in respect to ground when: The motor was on a low setting, A midpoint 1, a midpoint 2 and when the motor was on a fast setting by adjusting the potentiometer for each scenario. 
+### Circuit 4
+For circuit 4 that included a motor, we measured the voltage across the given test points, and components: Resistor 1 and 2 (R1 and R2) and Motor 1 (M1) in respect to ground when: The motor was on a low setting, A midpoint 1, a midpoint 2 and when the motor was on a fast setting by adjusting the potentiometer for each scenario. 
 We further measured the current through M1 (Collector current) and R2 (base current) for each scenario and used their values to determine the Gain for each scenario using the formular: Gain = Collector Current/ Base current 
 Every value measured was double checked and recorded in a table 
 
