@@ -6,8 +6,9 @@ By: Zachary Lloyd, Andrew Meade, Z Uruakpa
 ***
 ## Summary
 ***
-
-We tested 3 circuits, one with an LED diode, another including a transistor with the LED, and finally one with a motor and transistors. The tests yielded the usefulness of a transistor to deliver higher current to various diodes that pull current than the current that was delivered to the transistor.
+In this lab we wanted to test the behavior of transistors in a circuit. We tested the effects of a BJT, or bipolar junction transistor on a circuit operating an LED and an electric motor. A BJT is a simple form of a transistor, that allowed us to observe its effects as both a switch and a current regulator. By using the LED and an electric motor attached to a pair of wheels, we were able to observe directly, by the changing brightness and speed of the wheels spinning, how the transistor effects the current going through these devices. We also explored diodes, which are essential for controlling the direction of current flow as part of our circuit. We used a potentiometer to alter the current flowing into the transistor to explore its different functions, as the transistors behavior is dependent on the amount of current flowing into its base.
+  
+We tested 3 circuits, one with an LED diode, another including a transistor with the LED, and finally one with a motor and transistor. The tests showed the usefulness of a transistor to amplify current as well as to act as a switch. We also saw the difference between ideal and real transistors, as variable voltage across the transistor makes it less effective as a switch than an ideal one would be, and can cause variable gain in the current. 
 
 ***
 ## Materials
@@ -188,8 +189,8 @@ Comparing these 2 values, it's apparent that the transistor is necessary to crea
 ***
 ## Conclusion
 ***
+Through this lab, we developed a stronger grasp of diodes and BJTs, particularly their practical applications and limitations. A key takeaway was the distinction between ideal and real transistors. While ideal transistors are often treated as perfect switches, the lab revealed that in reality, a small voltage drop always exists between the collector and emitter. We also learned about how their gain (β) depends on load conditions, and how they could be used to amplify current to apply t devices that require a higher current than might be practical to apply otherwise. Understanding these factors is essential for designing reliable circuits. Additionally, the lab highlighted the role of diodes, including LEDs, in modern electronics, and helped us learn how to use potentiometers, transistors and diodes together to make more complex circuits that can have variable outputs. By experimenting with BJTs in different configurations, we learned how to use them effectively for both switching and current control. This hands-on experience helped show the relationship between theory and real-world applications, deepening our understanding of semiconductor devices in practical circuits. 
 
-A transistor can be used to deliver higher current needs than what was delivered to the system.
 
 
 
