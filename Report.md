@@ -66,6 +66,18 @@ The 3rd Circuit included a motor to observe the voltage and current at different
 ***
 ## Test Procedure and Results
 ***
+A total of four circuits were built with the given schematics. We ensured to measure every resistor used and measured the voltages at each test point with respect to ground as labeled on each schematic diagram. 
+
+For the circuit 2 that included LEDs, we measured voltage drops across the transistor when the LED was switched off and switched on. Values were recorded in a table
+
+For Circuit 3 that included a potentiometer, we measured the voltage across the given test points, Resistor 1 and 2 (R1 and R2) and LED 1 in respect to ground when: The LED was dim, A midpoint 1, a midpoint 2 and when the LED was bright by adjusting the potentiometer for each scenario.
+We further measured the current through LED1 (Collector current) and R2 (base current) for each scenario and used their values to determine the Gain for each scenario using the formular: Gain = Collector Current/ Base current 
+Every value measured was double checked and recorded in a table 
+
+For circuit 4 that included a motor, we measured the voltage across the given test points Resistor 1 and 2 (R1 and R2) and Motor 1 (M1) in respect to ground when: The motor was on a low setting, A midpoint 1, a midpoint 2 and when the motor was on a fast setting by adjusting the potentiometer for each scenario. 
+We further measured the current through M1 (Collector current) and R2 (base current) for each scenario and used their values to determine the Gain for each scenario using the formular: Gain = Collector Current/ Base current 
+Every value measured was double checked and recorded in a table 
+
 
 
 <img src= https://github.com/user-attachments/assets/c5a4d349-f0b1-4f2c-8405-c423739dca5a width=50%>
