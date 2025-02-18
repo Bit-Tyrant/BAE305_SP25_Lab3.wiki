@@ -193,11 +193,7 @@ The measured V<sub>CE</sub> is 3.695 V when the switch is off, significantly mor
 
 ***
 
-Discussion Question 1: What is the voltage drop (VCE) across the transistor (Q1) when
-the motor is in the Fast setting? How does this compare with the circuit that drove the
-LED?
-
-V<sub>CE</sub> across Q<sub>1</sub> while the motor is on the fast setting is 70 mV.
+V<sub>CE</sub> across Q<sub>1</sub> while the motor is on the fast setting is 70 mV( Table 5), while V<sub>CE</sub>  for the brightest setting on the LED is 15 mV. Both of these are non-zero, and different from each other, showing that in a non-ideal transistor it can never act as a perfect switch even when it is all the way on. There is always a small variable voltage drop across the transistor. This can also contribute to some variation in gain. 
 
 ***
 
